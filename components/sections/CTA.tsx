@@ -105,7 +105,8 @@ export default function CTA() {
               ukarionisofienm@gmail.com →
             </a>
             <a
-              href="#"
+              href="/Matthew-Ukarionisofien-CV.pdf"
+              download="Matthew-Ukarionisofien-CV.pdf"
               style={{
                 display: "inline-flex",
                 alignItems: "center",
