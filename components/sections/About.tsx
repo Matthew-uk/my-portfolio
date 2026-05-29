@@ -71,15 +71,16 @@ export default function About() {
         <Reveal>
           <div style={{ display: "flex", flexDirection: "column", gap: "1.25rem" }}>
             <p style={{ fontSize: "1rem", color: "var(--text-muted)", lineHeight: 1.7, margin: 0 }}>
-              I&apos;m a software engineer based in{" "}
-              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
-                Port Harcourt, Nigeria
-              </strong>
-              , with a B.Sc. in Computer Science and{" "}
+              I&apos;m a software engineer with a B.Sc. in Computer Science and{" "}
               <strong style={{ color: "var(--text)", fontWeight: 600 }}>5+ years</strong>{" "}
               shipping production code for clients around the world — from small
-              businesses to large-scale platforms across Nigeria, the United States,
-              the United Kingdom, and Spain.
+              businesses to large-scale platforms across the United States, the
+              United Kingdom, Spain, Nigeria, and beyond. I work{" "}
+              <strong style={{ color: "var(--text)", fontWeight: 600 }}>
+                remote-first and open to roles anywhere
+              </strong>
+              , and I&apos;ve already shipped for teams well outside my home
+              country.
             </p>
 
             <p style={{ fontSize: "1rem", color: "var(--text-muted)", lineHeight: 1.7, margin: 0 }}>

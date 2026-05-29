@@ -48,7 +48,7 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Matthew Ukarionisofien — Software Engineer",
   description:
-    "Full-stack engineer with 5+ years shipping mobile and web products for clients across Nigeria, the US, the UK, Spain and beyond. Based in Port Harcourt, working globally.",
+    "Full-stack engineer with 5+ years shipping mobile, web, and real-time systems for clients across the US, UK, Spain, Nigeria, and beyond. Remote-first, available worldwide.",
   openGraph: {
     title: "Matthew Ukarionisofien — Software Engineer",
     description:

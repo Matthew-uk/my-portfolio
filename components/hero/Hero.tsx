@@ -6,7 +6,7 @@ import TypedText from "./TypedText";
 const metaItems = [
   { label: "Status", value: "Open to roles", dot: true },
   { label: "Focus", value: "Mobile · Web · Backend" },
-  { label: "Based in", value: "Port Harcourt · Working globally" },
+  { label: "Availability", value: "Worldwide · Remote-first" },
   { label: "Years", value: "5+ shipping" },
 ];
 
@@ -72,7 +72,7 @@ export default function Hero() {
               animation: "pulse-dot 2s ease-in-out infinite",
             }}
           />
-          Available for work · Based in Port Harcourt · Working globally
+          Available for work · Open to roles worldwide
         </span>
       </motion.div>
 
@@ -165,12 +165,13 @@ export default function Hero() {
           }}
         >
           I&apos;m Matthew Ukarionisofien — a full-stack engineer with{" "}
-          <span style={{ color: "var(--text)" }}>5+ years</span> shipping mobile
-          and web products for clients across Nigeria, the US, the UK, Spain and
-          beyond. I specialise in React Native, Next.js, and pragmatic systems
-          design — currently building{" "}
-          <span style={{ color: "var(--text)" }}>Roomly</span> while delivering
-          client work for small businesses and large-scale platforms alike.
+          <span style={{ color: "var(--text)" }}>5+ years</span> shipping
+          mobile, web, and real-time systems for clients across the US, UK,
+          Spain, Nigeria, and beyond. I specialise in React Native, Next.js,
+          and pragmatic systems design — currently building{" "}
+          <span style={{ color: "var(--text)" }}>Roomly</span> while taking on
+          gigs for startups and large-scale platforms alike.{" "}
+          <span style={{ color: "var(--text)" }}>Available worldwide.</span>
         </span>
       </motion.p>
 
@@ -291,75 +292,40 @@ export default function Hero() {
         </a>
       </motion.div>
 
-      {/* Bottom: scroll cue (left) + coords (right) */}
-      <div
+      {/* Bottom: scroll cue (centered) */}
+      <motion.div
+        {...fadeUp(1.0, !!reduced)}
         style={{
           position: "absolute",
           bottom: "2.5rem",
-          left: "4vw",
-          right: "4vw",
+          left: "50%",
+          transform: "translateX(-50%)",
           display: "flex",
-          justifyContent: "space-between",
-          alignItems: "flex-end",
+          flexDirection: "column",
+          alignItems: "center",
+          gap: "0.5rem",
         }}
       >
-        {/* Scroll cue */}
-        <motion.div
-          {...fadeUp(1.0, !!reduced)}
+        <span
           style={{
-            display: "flex",
-            flexDirection: "column",
-            alignItems: "center",
-            gap: "0.5rem",
+            fontFamily: "var(--font-jetbrains-mono), monospace",
+            fontSize: "0.6rem",
+            letterSpacing: "0.18em",
+            textTransform: "uppercase",
+            color: "var(--text-faint)",
           }}
         >
-          <span
-            style={{
-              fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "0.6rem",
-              letterSpacing: "0.18em",
-              textTransform: "uppercase",
-              color: "var(--text-faint)",
-            }}
-          >
-            Scroll
-          </span>
-          <div
-            style={{
-              width: 1,
-              height: 40,
-              background: "var(--accent)",
-              animation: "scroll-cue 2s ease-in-out infinite",
-            }}
-          />
-        </motion.div>
-
-        {/* Coords */}
-        <motion.div {...fadeUp(1.0, !!reduced)} style={{ textAlign: "right" }}>
-          <p
-            style={{
-              fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "0.65rem",
-              letterSpacing: "0.1em",
-              color: "var(--text-faint)",
-              margin: 0,
-            }}
-          >
-            Port Harcourt ⟶ Everywhere
-          </p>
-          <p
-            style={{
-              fontFamily: "var(--font-jetbrains-mono), monospace",
-              fontSize: "0.6rem",
-              letterSpacing: "0.1em",
-              color: "var(--text-faint)",
-              margin: "0.15rem 0 0",
-            }}
-          >
-            v.2026.05
-          </p>
-        </motion.div>
-      </div>
+          Scroll
+        </span>
+        <div
+          style={{
+            width: 1,
+            height: 40,
+            background: "var(--accent)",
+            animation: "scroll-cue 2s ease-in-out infinite",
+          }}
+        />
+      </motion.div>
 
       {/* typed.js em → accent color */}
       <style>{`
